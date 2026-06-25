@@ -1,0 +1,43 @@
+
+
+h1{
+    font-size:  29px;
+    border: 11px solid;
+    height: auto;
+    width: auto;
+
+}
+
+ table,td{
+    border: 1px solid;
+    border-collapse: collapse;
+  
+}
+
+thead td{
+
+    text-align: center;
+}
+tr{
+height: 40px;
+text-align: left;
+}
+
+table {
+    width: 100%
+    }
+
+td:hover{
+
+    background-color: brown;
+}
+
+tr:nth-child(even){
+
+    background-color: blueviolet;
+}
+
+.content{
+    border: 6px red solid;
+    border-radius: 5px;
+}
